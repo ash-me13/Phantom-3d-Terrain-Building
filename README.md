@@ -6,11 +6,11 @@ That's pretty much what I wanted to try with **3D Terrain Generation.**
 
 It's a browser-based 3D world generator made using JavaScript and Three.js. You can generate different landscapes with mountains, valleys, lakes, forests and even snowy peaks. Every world is generated automatically, so you don't have to build the terrain yourself. 
 
-And yes, you can change the seed and get a completely different world! :)
+And yes, you can change the seed and get a completely different world!
 
 ## Preview of the project
 
-![Demo of 3D Terrain] (src/assets/preview.gif)
+![Demo of 3D Terrain](https://github.com/ash-me13/Phantom-3d-Terrain-Building/blob/main/src/assets/preview.gif)
 
 ## ✨ Things you can play around with 
 
